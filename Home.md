@@ -1,4 +1,4 @@
- ![](cover.png)
+ ![](https://github.com/larics/Petri.Net/wiki/cover.png)
 
 **Table of content**
 
