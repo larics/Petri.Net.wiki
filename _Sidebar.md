@@ -8,7 +8,7 @@
 
 [4.PetriNET document](4.PetriNET document)
 
-[5.PetriNET Editor](5.PetriNET Editor])
+[5.PetriNET Editor](5.PetriNET Editor)
 
 [6.Places](6.Places)
 
