@@ -1,4 +1,4 @@
-Welcome to the Petri.Net wiki!
+ ![](cover.png)
 
 **Table of content**
 
